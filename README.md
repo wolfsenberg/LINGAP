@@ -1,4 +1,9 @@
-<h1 align="center">LINGAP</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/brand/logo-dark.png">
+    <img src="docs/assets/brand/logo-light.png" alt="LINGAP" width="420">
+  </picture>
+</h1>
 
 <h3 align="center">Ledger for Integrity, Need-based Giving, Aid Provenance, and Protection</h3>
 
@@ -16,6 +21,7 @@
 
 <p align="center">
   <a href="#features">Features</a> &middot;
+  <a href="#screenshots">Screenshots</a> &middot;
   <a href="#demo">Demo</a> &middot;
   <a href="#deployment">Deployment</a> &middot;
   <a href="#how-to-run-locally">Getting started</a> &middot;
@@ -45,6 +51,16 @@
 - Streak rewards for consecutive monthly donors
 - Personal impact dashboard (total donated, campaigns helped, lives impacted estimate)
 - Volunteer matching — connect donors who want to give time, not money
+
+## Screenshots
+
+Captured from the [live LINGAP app](https://lingap-ledger.vercel.app/). Click a preview to open the full image.
+
+| Home | Discover campaigns |
+| --- | --- |
+| [<img src="docs/assets/screenshots/home.png" alt="LINGAP home page with verified giving, escrow protection, and campaign highlights" width="400">](docs/assets/screenshots/home.png) | [<img src="docs/assets/screenshots/discover.png" alt="Discover campaigns page with campaign categories and donation cards" width="400">](docs/assets/screenshots/discover.png) |
+| **Proof Center** | **Sign in** |
+| [<img src="docs/assets/screenshots/proof-center.png" alt="Proof Center showing campaign verification and transparency information" width="400">](docs/assets/screenshots/proof-center.png) | [<img src="docs/assets/screenshots/sign-in.png" alt="LINGAP sign-in page for a trusted donor account" width="400">](docs/assets/screenshots/sign-in.png) |
 
 ## Demo
 
